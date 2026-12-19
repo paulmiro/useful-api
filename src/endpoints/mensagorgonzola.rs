@@ -31,7 +31,7 @@ async fn fetch_gorgonzola() -> Result<GorgonzolaData, ApiError> {
     };
 
     let url = format!(
-        "https://openmensa.alexanderwallau.de/CAMPO/{}",
+        "https://stwb.om.alexanderwallau.de/CAMPO/{}",
         date.format("%Y-%m-%d")
     );
 
